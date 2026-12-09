@@ -60,7 +60,7 @@ At `Kp = 100`, the robot turned too little and lost the line. At `Kp = 350`, it 
 ## Project Demonstration (Video Links)
 
 - [PID Line Follower Demo on YouTube](https://youtu.be/1ytT1zx-veo). Five PID runs, five Lab 3 runs, and a comparison of all ten runs in one view. The footage is silent and plays at 2× speed.
-- [Download the demo MP4](screenshots_videos/ECE528-PID-Line-Follower-Demo.mp4) or browse the [full-length run recordings](screenshots_videos/recordings/) and [screenshots](screenshots_videos/).
+- [Download the demo MP4](screenshots_videos/ECE528-PID-Line-Follower-Demo.mp4) or browse the [original MOV recordings](screenshots_videos/original_recordings/) and [screenshots](screenshots_videos/).
 
 ## Conclusion
 
